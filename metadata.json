@@ -1,0 +1,6 @@
+{
+  "name": "Visor de Prompt",
+  "description": "Visor de Prompt minimalista y profesional para Hotmart Club con función de copiado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
